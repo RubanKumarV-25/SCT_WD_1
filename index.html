@@ -1,0 +1,86 @@
+ 
+
+<!doctype html>
+<html lang="en">
+<head>
+       <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Landing Page — Interactive Fixed Navigation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav" id="siteNav" aria-label="Primary">
+    <div class="brand" aria-hidden="false">
+      <div class="logo">L</div>
+      <div class="text">
+        <div class="company">Your Company</div>
+        <div class="sub">Landing</div>
+      </div>
+    </div>
+
+    <ul class="menu" id="navMenu" role="menubar">
+      <li role="none"><a role="menuitem" href="#home" data-link data-section="home" class="active">Home</a></li>
+      <li role="none"><a role="menuitem" href="#features" data-link data-section="features">Features</a></li>
+      <li role="none"><a role="menuitem" href="#pricing" data-link data-section="pricing">Pricing</a></li>
+      <li role="none"><a role="menuitem" href="#about" data-link data-section="about">About</a></li>
+      <li role="none"><a role="menuitem" href="#contact" data-link data-section="contact">Contact</a></li>
+    </ul>
+
+    <div class="actions">
+      <a class="cta" href="#contact">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-expanded="false" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero" id="home">
+      <div class="wrap container">
+        <h1>Beautiful, responsive navigation that reacts to you.</h1>
+        <p class="lead">A fixed navigation menu that changes style when you scroll and highlights items on hover or while navigating. Fully responsive with accessible keyboard support.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#features">See features</a>
+          <a class="ghost" href="#pricing">View pricing</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="sections">
+      <section id="features" class="card">
+        <h2>Features</h2>
+        <p class="muted">Hover to see micro-interactions, click a menu item to mark it active, or scroll to watch the nav compress and recolor.</p>
+        <div class="grid-3">
+          <div class="feature">Sticky & fixed</div>
+          <div class="feature">Scroll-aware styles</div>
+          <div class="feature">Accessible keyboard nav</div>
+        </div>
+      </section>
+
+      <section id="pricing" class="card">
+        <h2>Pricing</h2>
+        <p class="muted">Simple plans so you can focus on building. Replace with your real pricing grid.</p>
+      </section>
+
+      <section id="about" class="card">
+        <h2>About</h2>
+        <p class="muted">Add your company story here. The nav above stays visible on every page and works across sections.</p>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p class="muted">Call to action or a small contact form area could live here.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Your Company — made with care
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
